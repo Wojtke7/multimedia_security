@@ -1,0 +1,39 @@
+{
+  "claim_generator_info": [
+    {
+      "name": "projekt-c2pa-osoba1",
+      "version": "1.0.0"
+    }
+  ],
+  "title": "edited-signed",
+  "assertions": [
+    {
+      "label": "c2pa.actions",
+      "data": {
+        "actions": [
+          {
+            "action": "c2pa.cropped",
+            "softwareAgent": {
+              "name": "ImageMagick"
+            },
+            "description": "Crop to the castle area"
+          },
+          {
+            "action": "c2pa.color_adjustments",
+            "softwareAgent": {
+              "name": "ImageMagick"
+            },
+            "description": "Sepia filter"
+          },
+          {
+            "action": "c2pa.resized",
+            "softwareAgent": {
+              "name": "ImageMagick"
+            },
+            "description": "Downscale to 1024 px width"
+          }
+        ]
+      }
+    }
+  ]
+}

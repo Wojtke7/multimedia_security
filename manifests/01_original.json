@@ -1,0 +1,42 @@
+{
+  "claim_generator_info": [
+    {
+      "name": "projekt-c2pa-osoba1",
+      "version": "1.0.0"
+    }
+  ],
+  "title": "original-signed",
+  "assertions": [
+    {
+      "label": "c2pa.actions",
+      "data": {
+        "actions": [
+          {
+            "action": "c2pa.created",
+            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/print",
+            "softwareAgent": {
+              "name": "projekt-c2pa-osoba1",
+              "version": "1.0.0"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "label": "stds.schema-org.CreativeWork",
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "author": [
+          {
+            "@type": "Organization",
+            "name": "C2PA Project (TEST) - signing chain"
+          }
+        ],
+        "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "isBasedOn": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_LOC_print.jpg"
+      },
+      "kind": "Json"
+    }
+  ]
+}

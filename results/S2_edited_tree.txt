@@ -1,0 +1,7 @@
+Tree View:
+ Asset:02_edited_signed.jpg, Manifest:urn:c2pa:101b9190-3dfe-4674-97c0-e0ee59f5f3d4
+├── Assertion:c2pa.actions.v2
+└── Asset:Untitled, Manifest:urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2
+    ├── Assertion:c2pa.actions.v2
+    └── Assertion:stds.schema-org.CreativeWork
+

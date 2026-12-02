@@ -1,0 +1,11 @@
+# Downloaded by scripts/00_setup_tools.sh (pinned version + SHA-256)
+tools/
+
+# Private keys - even test keys stay out of the repository.
+# Without them scripts/01_gen_certs.sh generates a new PKI on the next run.
+certs/*.key
+
+# Manifests with absolute local paths to the keys
+out/**/*.resolved.json
+
+.DS_Store

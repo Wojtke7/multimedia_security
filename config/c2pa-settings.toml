@@ -1,0 +1,4 @@
+# Intentionally (almost) empty c2patool settings file.
+# The scripts point C2PATOOL_SETTINGS at this file so that a global
+# configuration in ~/.config/c2pa/c2pa.toml cannot change the results.
+# Trust anchors are passed explicitly in scripts/04_verify.sh.
