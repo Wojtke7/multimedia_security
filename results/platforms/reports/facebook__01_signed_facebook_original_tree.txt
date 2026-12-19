@@ -1,0 +1,6 @@
+Tree View:
+ Asset:01_signed_facebook_original.jpg, Manifest:urn:c2pa:6dfe8dea-f539-5d7b-1277-46625fc2a08f
+├── Assertion:c2pa.actions.v2
+├── Assertion:com.meta.provenance-summary.metadata
+└── Asset:Source asset
+

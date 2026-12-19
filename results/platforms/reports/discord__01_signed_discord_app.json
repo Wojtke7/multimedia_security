@@ -1,0 +1,110 @@
+{
+  "active_manifest": "urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2",
+  "manifests": {
+    "urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2": {
+      "claim_generator_info": [
+        {
+          "name": "projekt-c2pa-osoba1",
+          "version": "1.0.0",
+          "org.contentauth.c2pa_rs": "0.90.23"
+        }
+      ],
+      "title": "original-signed",
+      "instance_id": "xmp:iid:6da57e4d-9dc0-4418-ba7a-e27a00effb4b",
+      "thumbnail": {
+        "format": "image/jpeg",
+        "identifier": "self#jumbf=/c2pa/urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2/c2pa.assertions/c2pa.thumbnail.claim"
+      },
+      "assertions": [
+        {
+          "label": "c2pa.actions.v2",
+          "data": {
+            "actions": [
+              {
+                "action": "c2pa.created",
+                "softwareAgent": {
+                  "name": "projekt-c2pa-osoba1",
+                  "version": "1.0.0"
+                },
+                "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/print"
+              }
+            ]
+          }
+        },
+        {
+          "label": "stds.schema-org.CreativeWork",
+          "data": {
+            "@context": "https://schema.org",
+            "@type": "CreativeWork",
+            "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+            "author": [
+              {
+                "@type": "Organization",
+                "name": "C2PA Project (TEST) - signing chain"
+              }
+            ],
+            "isBasedOn": "https://commons.wikimedia.org/wiki/File:Neuschwanstein_Castle_LOC_print.jpg"
+          },
+          "kind": "Json"
+        }
+      ],
+      "signature_info": {
+        "alg": "Es256",
+        "issuer": "C2PA Project (TEST)",
+        "common_name": "C2PA Test Signer",
+        "cert_serial_number": "120501776433267967063837066142976008747898602152"
+      },
+      "label": "urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2",
+      "claim_version": 2
+    }
+  },
+  "validation_results": {
+    "activeManifest": {
+      "success": [
+        {
+          "code": "signingCredential.trusted",
+          "url": "self#jumbf=/c2pa/urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2/c2pa.signature",
+          "explanation": "signing certificate trusted, found in System trust anchors"
+        },
+        {
+          "code": "claimSignature.insideValidity",
+          "url": "self#jumbf=/c2pa/urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2/c2pa.signature",
+          "explanation": "claim signature valid"
+        },
+        {
+          "code": "claimSignature.validated",
+          "url": "self#jumbf=/c2pa/urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2/c2pa.signature",
+          "explanation": "claim signature valid"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "url": "self#jumbf=/c2pa/urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2/c2pa.assertions/c2pa.hash.data",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.hash.data"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "url": "self#jumbf=/c2pa/urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2/c2pa.assertions/c2pa.thumbnail.claim",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.thumbnail.claim"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "url": "self#jumbf=/c2pa/urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2/c2pa.assertions/c2pa.actions.v2",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/c2pa.actions.v2"
+        },
+        {
+          "code": "assertion.hashedURI.match",
+          "url": "self#jumbf=/c2pa/urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2/c2pa.assertions/stds.schema-org.CreativeWork",
+          "explanation": "hashed uri matched: self#jumbf=c2pa.assertions/stds.schema-org.CreativeWork"
+        },
+        {
+          "code": "assertion.dataHash.match",
+          "url": "self#jumbf=/c2pa/urn:c2pa:8e2d4cbc-2a38-4648-8f64-ff7832b96ad2/c2pa.assertions/c2pa.hash.data",
+          "explanation": "data hash valid"
+        }
+      ],
+      "informational": [],
+      "failure": []
+    }
+  },
+  "validation_state": "Trusted"
+}
