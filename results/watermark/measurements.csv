@@ -1,0 +1,13 @@
+cohort,operation,format,width,height,embedded_manifest,watermark_detected,decoded_schema,decoded_id,exact_id_match,archive_lookup,archive_validation,consistency
+marked,byte_copy,JPEG,1920,1362,Trusted,True,2,01110100100110100100110001001100101011100101100110010110000101110111,True,matched,Trusted,same_identifier
+marked,jpeg_q92,JPEG,1920,1362,absent,True,2,01110100100110100100110001001100101011100101100110010110000101110111,True,matched,Trusted,archived_manifest_found
+marked,jpeg_q61_progressive,JPEG,1920,1362,absent,True,2,01110100100110100100110001001100101011100101100110010110000101110111,True,matched,Trusted,archived_manifest_found
+marked,resize_1600_jpeg_q92,JPEG,1600,1135,absent,True,2,01110100100110100100110001001100101011100101100110010110000101110111,True,matched,Trusted,archived_manifest_found
+marked,webp_q80,WEBP,1920,1362,absent,True,2,01110100100110100100110001001100101011100101100110010110000101110111,True,matched,Trusted,archived_manifest_found
+marked,center_crop_jpeg_q92,JPEG,1056,1022,absent,False,,,False,not_attempted,,insufficient_evidence
+control,byte_copy,JPEG,1920,1362,Trusted,True,3,100000011100010101001100111110101110111011111110110000000110010010111100010,False,not_found,,insufficient_evidence
+control,jpeg_q92,JPEG,1920,1362,absent,False,,,False,not_attempted,,insufficient_evidence
+control,jpeg_q61_progressive,JPEG,1920,1362,absent,False,,,False,not_attempted,,insufficient_evidence
+control,resize_1600_jpeg_q92,JPEG,1600,1135,absent,False,,,False,not_attempted,,insufficient_evidence
+control,webp_q80,WEBP,1920,1362,absent,False,,,False,not_attempted,,insufficient_evidence
+control,center_crop_jpeg_q92,JPEG,1056,1022,absent,False,,,False,not_attempted,,insufficient_evidence

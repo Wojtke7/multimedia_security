@@ -1,0 +1,16 @@
+{
+  "platform": "macOS-26.7.3-arm64-arm-64bit",
+  "python": "3.12.13",
+  "trustmark": "0.9.2",
+  "torch": "2.16.0",
+  "torchvision": "0.29.2",
+  "Pillow": "13.0.0",
+  "c2patool": "c2patool 0.29.1",
+  "openssl": "OpenSSL 3.6.3 9 Jun 2026 (Library: OpenSSL 3.6.3 9 Jun 2026)",
+  "model": "Q",
+  "device": "cpu",
+  "error_correction": "BCH_4",
+  "watermark_id": "01110100100110100100110001001100101011100101100110010110000101110111",
+  "baseline_jpeg_quality": 95,
+  "baseline_psnr_db": 41.4663
+}

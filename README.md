@@ -133,7 +133,7 @@ Both scenarios matched the expected result. The manifest tree of the final file 
 - The edit is done by ImageMagick, which does not support C2PA. The edit manifest declares the actions, but nothing checks that they
   match the actual pixel changes. This is one route to contradictions between the manifest and the content (cf. arXiv:2603.02378).
 - The ingredient shows up as "Untitled" in the manifest tree, because c2patool 0.27.23 does not carry over the parent's file name. This does not affect validation.
-- Watermarking is not part of this stage.
+- The [watermark experiment](results/watermark/RESULTS.md) tests whether an open pixel watermark can locate the archived source manifest after local image transformations.
 
 ## Licences
 

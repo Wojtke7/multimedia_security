@@ -1,0 +1,6 @@
+{
+  "state": "absent",
+  "returncode": 1,
+  "stderr": "Error: No claim found\n",
+  "stdout": ""
+}
